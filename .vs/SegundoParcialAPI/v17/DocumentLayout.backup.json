@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Carlos\\source\\repos\\SegundoParcialAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99D048AE-52F6-4457-808E-5A5214115BCB}|SegundoParcialAPI.csproj|c:\\users\\carlos\\source\\repos\\segundoparcialapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99D048AE-52F6-4457-808E-5A5214115BCB}|SegundoParcialAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99D048AE-52F6-4457-808E-5A5214115BCB}|SegundoParcialAPI.csproj|c:\\users\\carlos\\source\\repos\\segundoparcialapi\\controllers\\carteleracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99D048AE-52F6-4457-808E-5A5214115BCB}|SegundoParcialAPI.csproj|solutionrelative:controllers\\carteleracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99D048AE-52F6-4457-808E-5A5214115BCB}|SegundoParcialAPI.csproj|c:\\users\\carlos\\source\\repos\\segundoparcialapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99D048AE-52F6-4457-808E-5A5214115BCB}|SegundoParcialAPI.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99D048AE-52F6-4457-808E-5A5214115BCB}|SegundoParcialAPI.csproj|c:\\users\\carlos\\source\\repos\\segundoparcialapi\\models\\respuestaapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99D048AE-52F6-4457-808E-5A5214115BCB}|SegundoParcialAPI.csproj|solutionrelative:models\\respuestaapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99D048AE-52F6-4457-808E-5A5214115BCB}|SegundoParcialAPI.csproj|c:\\users\\carlos\\source\\repos\\segundoparcialapi\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99D048AE-52F6-4457-808E-5A5214115BCB}|SegundoParcialAPI.csproj|solutionrelative:models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Carlos\\source\\repos\\SegundoParcialAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Carlos\\source\\repos\\SegundoParcialAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:28:30.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CarteleraController.cs",
+              "DocumentMoniker": "C:\\Users\\Carlos\\source\\repos\\SegundoParcialAPI\\Controllers\\CarteleraController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CarteleraController.cs",
+              "ToolTip": "C:\\Users\\Carlos\\source\\repos\\SegundoParcialAPI\\Controllers\\CarteleraController.cs",
+              "RelativeToolTip": "Controllers\\CarteleraController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAkwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:27:44.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Carlos\\source\\repos\\SegundoParcialAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Carlos\\source\\repos\\SegundoParcialAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:27:01.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RespuestaAPI.cs",
+              "DocumentMoniker": "C:\\Users\\Carlos\\source\\repos\\SegundoParcialAPI\\Models\\RespuestaAPI.cs",
+              "RelativeDocumentMoniker": "Models\\RespuestaAPI.cs",
+              "ToolTip": "C:\\Users\\Carlos\\source\\repos\\SegundoParcialAPI\\Models\\RespuestaAPI.cs",
+              "RelativeToolTip": "Models\\RespuestaAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:26:23.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pelicula.cs",
+              "DocumentMoniker": "C:\\Users\\Carlos\\source\\repos\\SegundoParcialAPI\\Models\\Pelicula.cs",
+              "RelativeDocumentMoniker": "Models\\Pelicula.cs",
+              "ToolTip": "C:\\Users\\Carlos\\source\\repos\\SegundoParcialAPI\\Models\\Pelicula.cs",
+              "RelativeToolTip": "Models\\Pelicula.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:25:50.721Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
